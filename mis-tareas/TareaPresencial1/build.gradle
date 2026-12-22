@@ -1,0 +1,53 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.JRJimenezReyes:entrada:1.0.3'
+    testImplementation platform('org.junit:junit-bom:6.0.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = [
+                'Ejercicio 1/src/main/java',
+                'Ejercicio 2/src/main/java'
+            ]
+        }
+    }
+}
+
+// Por defecto: Ejercicio 1
+application {
+    mainClass = 'org.example.Main'
+}
+
+tasks.register('runEjercicio1', JavaExec) {
+    group = 'application'
+    description = 'Ejecuta el Orquestador-Generador-Sumador (Ejercicio 1).'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'org.example.Main'
+}
+
+tasks.register('runEjercicio2', JavaExec) {
+    group = 'application'
+    description = 'Ejecuta la Sala de Estética (Ejercicio 2). Sin args: 3 10. Atención fija 10 s. Ej: --args="3 6"'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'org.example.ejercicio2.MainSalaEstetica'
+}
+
+test {
+    useJUnitPlatform()
+}

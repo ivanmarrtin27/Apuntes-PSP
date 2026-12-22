@@ -19,6 +19,12 @@ Repositorio del curso completo de PSP (2026-2027): apuntes, ejemplos del profeso
 ### Mis tareas
 - `mis-tareas/Tarea01` — Comunicación entre procesos — **nota 6,50** (correcciones del profesor incorporadas)
 - `mis-tareas/Tarea02` — Comunicación entre procesos II — **nota 8,75** (correcciones del profesor incorporadas)
+- `mis-tareas/Tarea03` — Aplicación multihilos (taquillas y laboratorio fotográfico) — **nota 7,32** (tal como se entregó)
+- `mis-tareas/Tarea04` — Sincronización multihilos (relevos y SuperMarket) — **nota 8,75** (tal como se entregó)
+- `mis-tareas/TareaPresencial1` — Procesos y sala de estética — **nota 7,82** (tal como se entregó)
+- `mis-tareas/Tarea03` — Aplicación multihilos (taquillas y laboratorio fotográfico) — **nota 7,32** (tal como se entregó)
+- `mis-tareas/Tarea04` — Sincronización multihilos (relevos y SuperMarket) — **nota 8,75** (tal como se entregó)
+- `mis-tareas/TareaPresencial1` — Procesos y sala de estética — **nota 7,82** (tal como se entregó)
 
 ### Feedback del profesor
 - `feedback-profesor/comentarios-tareas-anteriores.md` — notas (6,50 / 8,75), rúbricas, lo que estaba bien y correcciones exactas ya aplicadas en el código
