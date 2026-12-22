@@ -1,20 +1,20 @@
 # Comentarios del profesor — Tareas PSP anteriores
 
-Notas y observaciones recibidas sobre las tareas de Programación de Servicios y Procesos del primer trimestre. Las correcciones exigidas ya están incorporadas en `mis-tareas/Tarea01` y `mis-tareas/Tarea02`.
+Notas y observaciones recibidas sobre las tareas de Programación de Servicios y Procesos del primer trimestre. Las correcciones exigidas ya están incorporadas en `mis-tareas/Tarea-1-Comunicacion-entre-procesos-corregida` y `mis-tareas/Tarea-2-Comunicacion-entre-procesos-II-corregida`. La entrega original está en las mismas carpetas sin el sufijo `-corregida`.
 
 ## Notas
 
 | Tarea | Nota | Desglose |
 | --- | --- | --- |
-| Tarea 1 — Comunicación entre procesos / Tubería + Lector-Escritor | **6,50** | R1 1,25 · R2 1,125 · R3 0,75 · R4 0 · R5 1,25 · R6 0,75 · R7 1 · R8 0,375 · R9 0 · R10 0 |
-| Tarea 2 — Comunicación entre procesos II | **8,75** | CE 1.e 9,5/10 · CE 1.g 8/10 (media) |
-| [Tarea 3 — Aplicación multihilos](../curso/feedback/PSP-Tarea03-AplicacionMultihilos.md) | **7,32** | Ejercicio 1 8,65 · Ejercicio 2 6,00 |
-| [Tarea 4 — Sincronización multihilos](../curso/feedback/PSP-Tarea04-SincronizacionMultihilos.md) | **8,75** | CE 2.j |
-| [Tarea presencial — Procesos y sala de estética](../curso/feedback/PSP-Presencial-ProcesosYSalaEstetica.md) | **7,82** | 1.f 7,50 · 1.h 8,50 · 1.i 4,25 · 2.c 10 · 2.e 10 · 2.f 10 · 2.h 4,50 |
+| Tarea 1: Comunicación entre procesos (Tubería + Lector-Escritor) | **6,50** | R1 1,25 · R2 1,125 · R3 0,75 · R4 0 · R5 1,25 · R6 0,75 · R7 1 · R8 0,375 · R9 0 · R10 0 |
+| Tarea 2: Comunicación entre procesos II | **8,75** | CE 1.e 9,5/10 · CE 1.g 8/10 (media) |
+| [Tarea 3: Aplicación Multihilos](../curso/feedback/PSP-Tarea-3-Aplicacion-Multihilos.md) | **7,32** | Ejercicio 1 8,65 · Ejercicio 2 6,00 |
+| [Tarea 4: Sincronización Multihilos](../curso/feedback/PSP-Tarea-4-Sincronizacion-Multihilos.md) | **8,75** | CE 2.j |
+| [Tarea 5: Tarea Presencial con ordenador](../curso/feedback/PSP-Tarea-5-Tarea-Presencial-con-ordenador.md) | **7,82** | 1.f 7,50 · 1.h 8,50 · 1.i 4,25 · 2.c 10 · 2.e 10 · 2.f 10 · 2.h 4,50 |
 
 ---
 
-## Feedback 1 — Tarea 01 (nota 6,50/10)
+## Feedback 1 — Tarea 1: Comunicación entre procesos (nota 6,50/10)
 
 ### Aspectos correctos
 
@@ -50,7 +50,7 @@ Notas y observaciones recibidas sobre las tareas de Programación de Servicios y
 
 ---
 
-## Feedback 2 — Tarea 02 (nota 8,75/10)
+## Feedback 2 — Tarea 2: Comunicación entre procesos II (nota 8,75/10)
 
 ### Aspectos correctos
 

@@ -1,8 +1,8 @@
-﻿# Tarea 01 — Comunicación entre procesos
+# Tarea 1: Comunicación entre procesos (versión corregida)
 
 **Alumno:** Iván Martín Molina  
 **Nota:** 6,50  
-**Estado:** correcciones del profesor incorporadas (ver `feedback-profesor/comentarios-tareas-anteriores.md`)
+**Estado:** correcciones del profesor incorporadas (ver `feedback-profesor/comentarios-tareas-anteriores.md`). La entrega original está en [`../Tarea-1-Comunicacion-entre-procesos`](../Tarea-1-Comunicacion-entre-procesos)
 
 ## Enunciado (resumen)
 Practicar creación de procesos en Java y comunicación mediante flujos (stdin/stdout) y tuberías.

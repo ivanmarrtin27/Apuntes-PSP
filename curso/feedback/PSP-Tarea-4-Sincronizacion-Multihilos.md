@@ -1,4 +1,4 @@
-# Corrección: PSP Tarea 4, sincronización multihilos
+# Corrección: PSP Tarea 4: Sincronización Multihilos
 
 | Campo | Valor |
 |---|---|

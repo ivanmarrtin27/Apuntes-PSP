@@ -1,4 +1,4 @@
-# Corrección: PSP Tarea 3, aplicación multihilos
+# Corrección: PSP Tarea 3: Aplicación Multihilos
 
 | Campo | Valor |
 |---|---|
